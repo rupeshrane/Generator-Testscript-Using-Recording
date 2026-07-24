@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Business Test Recorder</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+
+  <main>
+
+    <div class="header">
+      <div class="logo">T</div>
+
+      <div>
+        <h1>Test Script Recorder</h1>
+        <p>Record application actions securely</p>
+      </div>
+    </div>
+
+
+    <!-- <div class="privacy-banner">
+      <span class="privacy-icon">🔒</span>
+
+      <div>
+        <strong>Privacy Protected</strong>
+
+        <p>
+          Entered values and sensitive information are never recorded.
+          Only field labels and actions are captured.
+        </p>
+      </div>
+    </div> -->
+
+
+    <div class="recording-card">
+
+      <div class="status-row">
+
+        <div>
+          <span class="status-dot"></span>
+
+          <span id="status">
+            Not Recording
+          </span>
+        </div>
+
+        <span id="count">
+          0 actions
+        </span>
+
+      </div>
+
+
+      <!-- <div class="recording-info">
+
+        <div class="info-item">
+          <span class="info-icon">◉</span>
+
+          <div>
+            <strong>Automatic Section Detection</strong>
+
+            <small>
+              Sections are detected automatically from the application.
+            </small>
+          </div>
+        </div>
+
+
+        <div class="info-item">
+          <span class="info-icon">✓</span>
+
+          <div>
+            <strong>Smart Deduplication</strong>
+
+            <small>
+              Duplicate clicks and input events are automatically removed.
+            </small>
+          </div>
+        </div>
+
+
+        <div class="info-item">
+          <span class="info-icon">🔒</span>
+
+          <div>
+            <strong>Privacy Safe</strong>
+
+            <small>
+              Actual entered values are never stored.
+            </small>
+          </div>
+        </div>
+
+      </div> -->
+
+
+      <div class="main-actions">
+
+        <button
+          id="start"
+          class="primary-button"
+        >
+          <span>●</span>
+          Start Recording
+        </button>
+
+
+        <button
+          id="stop"
+          class="stop-button"
+          disabled
+        >
+          ■
+          Stop Recording
+        </button>
+
+      </div>
+
+    </div>
+
+
+    <div class="next-step-card">
+
+      <div class="step-icon">
+        1
+      </div>
+
+      <div>
+        <strong>Record your workflow</strong>
+
+        <p>
+          Click Start Recording and perform the required actions
+          in your application.
+        </p>
+      </div>
+
+    </div>
+
+
+    <div class="generation-card">
+
+      <div class="generation-header">
+
+        <div>
+          <h2>Test Script</h2>
+
+          <p>
+            Generate the test script after recording your workflow.
+          </p>
+        </div>
+
+        <span id="generated-status">
+          Not Generated
+        </span>
+
+      </div>
+
+
+      <div class="generation-actions">
+
+        <button
+          id="generate"
+          class="generate-button"
+        >
+          Generate Test Script
+        </button>
+
+
+        <button
+          id="export"
+          class="export-button"
+          disabled
+        >
+          Export Excel
+        </button>
+
+      </div>
+
+    </div>
+
+
+    <div class="utility-actions">
+
+      <button id="debug">
+        Recording Debug
+      </button>
+
+      <button id="clear">
+        Clear Recording
+      </button>
+
+    </div>
+
+
+    <section id="output"></section>
+
+  </main>
+
+
+  <!-- Local SheetJS library -->
+  <script src="../xlsx.full.min.js"></script>
+
+  <script src="../generator/test-case-generator.js"></script>
+
+  <script src="../export/excel-exporter.js"></script>
+
+  <script src="popup.js"></script>
+
+</body>
+</html>
