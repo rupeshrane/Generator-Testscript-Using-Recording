@@ -1,0 +1,15 @@
+EXCEL EXPORT SETUP
+
+1. Download the official SheetJS standalone browser build.
+2. Save the file exactly as:
+   xlsx.full.min.js
+
+3. Put it here:
+
+privacy_safe_business_recorder_v5/
+    manifest.json
+    xlsx.full.min.js   <-- here
+
+4. Load the folder using chrome://extensions.
+
+The extension does not load SheetJS from a CDN.

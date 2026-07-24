@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Business Test Recorder V5</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <h1>Business Test Recorder V5</h1>
+    <div class="privacy">Privacy mode: actual entered values are never recorded.</div>
+
+    <label>Title</label>
+    <input id="title" placeholder="Create Employee Application">
+
+    <div class="grid">
+      <div>
+        <label>ID</label>
+        <input id="id">
+      </div>
+      <div>
+        <label>State</label>
+        <select id="state">
+          <option>Design</option>
+          <option>Ready</option>
+          <option>Active</option>
+        </select>
+      </div>
+    </div>
+
+    <label>Area Path</label>
+    <input id="areaPath">
+
+    <label>Assigned To</label>
+    <input id="assignedTo">
+
+    <div id="status">Not Recording</div>
+
+    <div class="actions">
+      <button id="start">Start Recording</button>
+      <button id="stop">Stop Recording</button>
+      <button id="generate">Generate Test Case</button>
+      <button id="export">Export Excel</button>
+      <button id="debug">Recording Debug</button>
+      <button id="clear">Clear Recording</button>
+    </div>
+
+    <div id="count">Recorded steps: 0</div>
+    <section id="output"></section>
+  </main>
+
+  <script src="../xlsx.full.min.js"></script>
+  <script src="../generator/test-case-generator.js"></script>
+  <script src="../export/excel-exporter.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

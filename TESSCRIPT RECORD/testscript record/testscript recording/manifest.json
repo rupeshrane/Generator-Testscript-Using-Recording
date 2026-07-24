@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Privacy Safe Business Test Recorder V5",
+  "version": "5.0.0",
+  "description": "Privacy-safe business-action recorder that converts UI interactions into section-aware test scripts and Excel-ready test cases.",
+  "permissions": ["storage", "activeTab", "tabs", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_title": "Business Test Recorder",
+    "default_popup": "popup/popup.html"
+  },
+  "background": {
+    "service_worker": "background/service-worker.js"
+  },
+  "content_scripts": [{
+    "matches": ["<all_urls>"],
+    "js": [
+      "core/privacy.js",
+      "content/adapters/framework-adapter.js",
+      "content/element-resolver.js",
+      "content/section-resolver.js",
+      "content/business-action.js",
+      "content/response-observer.js",
+      "content/recorder.js"
+    ],
+    "run_at": "document_start",
+    "all_frames": true
+  }]
+}
